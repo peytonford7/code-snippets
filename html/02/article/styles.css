@@ -1,0 +1,34 @@
+@font-face {
+  font-family: 'Canterbury';
+  src: url('./CanterburyRegular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'TypewriterInked';
+  src: url('./TypewriterInked.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+#journal {
+    font-family: "Canterbury", "serif";
+}
+
+#headline {
+    font-family: "TypewriterInked", "serif";
+}
+
+#subtitle {
+    font-family: "Serif";
+}
+
+#photo {
+
+}
+
+#caption {
+
+}
+

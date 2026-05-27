@@ -1,0 +1,16 @@
+# List all hostnames
+grep "\.\|:" /etc/hosts | awk '{print $2}'
+# List all drives
+df -h | grep /dev/sd.\\\|nvme
+# List PATH line by line
+echo $PATH | tr : "\n"
+# Echo previous command in history
+history | tail -n2 | head -n1 | cut -c8-
+# Convert text to uppercase
+tr a-z A-Z
+# Convert text to lowercase
+tr A-Z a-z
+# Print CPU Model Name
+cat /proc/cpuinfo | grep "model name" | cut -d: -f2 | cut -c2- | uniq -c | cut -c6-
+# Print Linux Version
+cat /proc/version | tr ',' '\n' | sed '2s/^.//'

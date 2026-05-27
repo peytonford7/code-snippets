@@ -1,0 +1,27 @@
+#cow-img {
+    float: left;
+    margin-right: 20px;
+    width: 150px;
+    height: 125px;
+}
+/* Prevents boxes from breaking in small window */
+* {
+  box-sizing: border-box;
+}
+
+/* Fixes layout flow */
+.clearfix::after {
+  content: "";
+  clear: both;
+  display: table;
+}
+
+.season-img {
+    max-width: 300px;
+    height: 250px;
+    float: left;
+    width: 33.33%;
+    padding: 5px;
+}
+
+

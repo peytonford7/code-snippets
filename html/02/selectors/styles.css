@@ -1,0 +1,26 @@
+#header {
+    color: red;
+}
+
+#para1 {
+    color: orange;
+}
+
+#para2 {
+    color: blue;
+}
+
+.header {
+    font-weight: bold;
+    color: pink;
+}
+
+.para1 {
+    font-weight: bold;
+    color: purple;
+}
+
+.para2 {
+    font-weight: bold;
+    color: lightblue;
+}
